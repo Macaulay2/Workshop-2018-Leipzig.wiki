@@ -15,7 +15,7 @@ k=N.ReactionRates
   `R`.  It has the same name after all.  How do I get the variable in
   `R`?  How do I get the index `{0,1}` of the variable `k_{0,1}`?
 
-Q3. Can one work with generating function in M2? For example the moment generating function of the Gaussian distribution is *M(t) = exp(mt + (1/2)st^2)* and to compute the coefficient up to order three we can do 
+Q3. Can one work with generating function in M2? For example the moment generating function of the Gaussian distribution is *M(t) = exp(mt + (1/2)st^2)* and to compute the truncation up to order three we can do 
 
 ```
 R=QQ[m,s][t]/(t^4)
