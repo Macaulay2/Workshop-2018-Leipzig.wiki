@@ -15,8 +15,11 @@ k=N.ReactionRates
   `R`.  It has the same name after all.  How do I get the variable in
   `R`?  How do I get the index `{0,1}` of the variable `k_{0,1}`?
 
-Q3. Can one work with formal power series in M2?
+Q3. Can one work with generating function in M2? For example the moment generating function of the Gaussian distribution is *M(t) = exp(mt + (1/2)st^2)* and to compute the coefficient up to order three we can do 
 
 ```
-code here
+R=QQ[m,s][t]/(t^4)
+exp(m*t + (1/2)*s*t^2)
 ```
+
+Is there a more systematic way that can deal with more general generating functions? 
