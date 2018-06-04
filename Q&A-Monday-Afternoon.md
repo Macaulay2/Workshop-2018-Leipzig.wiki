@@ -23,3 +23,7 @@ exp(m*t + (1/2)*s*t^2)
 ```
 
 Is there a more systematic way that can deal with more general generating functions? 
+
+# answers
+
+See [[Q and A Monday log]].
