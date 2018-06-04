@@ -1,4 +1,3 @@
-# Polyhedra
 This project is about maintaining and extending the `Polyhedra.m2` package. Polyhedra is a package for computations with combinatorial objects, such as cones, fans, polyhedra and polyhedral complexes. It was originally developed by [René Birkner](http://www.osa.fu-berlin.de/mathematik/perspektiven/it-referent/index.html), here is an [article about Polyhedra](https://msp.org/jsag/2009/1-1/p03.xhtml).
 
 Polyhedra can be loaded and checked with
@@ -30,11 +29,11 @@ What should the datatype of a triangulation be? Refactor the method computing a 
 
 Add method `regularTriangulation` for a polytope, interfacing TOPCOM. Add deprecation warning to `triangulate`. Replace internal usages of `triangulate` by `regularTriangulation`.
 
-CHANGES MADE:
-- renamed triangulate to barycentricTriangulation
-- added tests for volume
-- made a new method called regularTriangulation that calls Topcom.m2
-- triangulate added for backwards compatibility, but has a warning
+#### Changes made
+- renamed `triangulate` to `barycentricTriangulation`
+- added tests for `volume`
+- made a new method called `regularTriangulation` that calls Topcom.m2
+- `triangulate` added for backwards compatibility, but has a warning
 
 ### Intersection Cohomology
 Can we implement combinatorial intersection cohomology for fans?
@@ -46,3 +45,9 @@ Sources:
 ### Eliminate deprecation warnings in documentation.
 ### Normaliz interface
 There is a Normaliz package, can we use it to compute Hilbert bases of cones? Especially cones with lineality.
+
+### cellDecompose
+What should the input of this method be? Right now it depends on the order of lattice points of the polytope, but instead of the lattice points it takes the polytope as input.
+#### Changes made
+- Rename `cellDecompose` to `regularSubdivision`
+- `cellDecompose` calls `regularSubdivision`, but gives a deprecation warning
