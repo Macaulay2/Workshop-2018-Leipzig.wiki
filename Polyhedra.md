@@ -29,11 +29,19 @@ Once inside you can build M2 according to the [instructions](http://www2.macaula
 What should the datatype of a triangulation be? Refactor the method computing a triangulation.
 
 Add method `regularTriangulation` for a polytope, interfacing TOPCOM. Add deprecation warning to `triangulate`. Replace internal usages of `triangulate` by `regularTriangulation`.
+
 CHANGES MADE:
 - renamed triangulate to barycentricTriangulation
 - added tests for volume
 - made a new method called regularTriangulation that calls Topcom.m2
 - triangulate added for backwards compatibility, but has a warning
+
+### Intersection Cohomology
+Can we implement combinatorial intersection cohomology for fans?
+Sources: 
+- Overview: [Braden](https://arxiv.org/abs/math/0511488)
+- Basic constructions: [BBFK1](https://arxiv.org/abs/math/0002181), [BL](https://arxiv.org/abs/math/0002006)
+- Proofs of Hard Lefschetz and Hodge–Riemann relations: [Karu](https://arxiv.org/abs/math/0112087), [BBFK2](https://arxiv.org/abs/math/0309352), [BL2](https://arxiv.org/abs/math/0302236)
 
 ### Eliminate deprecation warnings in documentation.
 ### Normaliz interface
