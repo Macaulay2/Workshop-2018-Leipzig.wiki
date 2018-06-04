@@ -29,6 +29,12 @@ Once inside you can build M2 according to the [instructions](http://www2.macaula
 What should the datatype of a triangulation be? Refactor the method computing a triangulation.
 
 Add method `regularTriangulation` for a polytope, interfacing TOPCOM. Add deprecation warning to `triangulate`. Replace internal usages of `triangulate` by `regularTriangulation`.
+CHANGES MADE:
+- renamed triangulate to barycentricTriangulation
+- added tests for volume
+- made a new method called regularTriangulation that calls Topcom.m2
+- triangulate added for backwards compatibility, but has a warning
+
 ### Eliminate deprecation warnings in documentation.
 ### Normaliz interface
 There is a Normaliz package, can we use it to compute Hilbert bases of cones? Especially cones with lineality.
