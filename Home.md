@@ -3,4 +3,5 @@ Welcome to the Workshop-2018-Leipzig wiki!
 [Q&A Questions for Monday](https://github.com/Macaulay2/Workshop-2018-Leipzig/wiki/Q&A-Monday-Afternoon)
 
 [Suggested restaurants for lunch for the week](https://drive.google.com/open?id=1XoNVk8XjYBkIxQ2He2Z9SHnZXHigRjXD&usp=sharing)
+
 To go to project pages, see on the right ---->
