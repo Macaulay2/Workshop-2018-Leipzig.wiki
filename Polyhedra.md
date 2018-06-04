@@ -43,6 +43,8 @@ Sources:
 - Proofs of Hard Lefschetz and Hodge–Riemann relations: [Karu](https://arxiv.org/abs/math/0112087), [BBFK2](https://arxiv.org/abs/math/0309352), [BL2](https://arxiv.org/abs/math/0302236)
 
 ### Eliminate deprecation warnings in documentation.
+Should deprecation warnings just be printed for a certain `debugLevel`?
+
 ### Normaliz interface
 There is a Normaliz package, can we use it to compute Hilbert bases of cones? Especially cones with lineality.
 
