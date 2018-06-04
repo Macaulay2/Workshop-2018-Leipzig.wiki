@@ -7,6 +7,7 @@ Tropical package
 4. Add treatment of nontrivial valuations
 5. Add interfaces to other tropical functionality in Polymake and Singular
 6. See other topics from https://github.com/Macaulay2/Workshop-2016-Warwick/wiki/Tropical-project
+7. Implement symmetries (as used in gfan).
 
 NormalToricVarieties
 1. Implement toric intersection theory (Chow rings).
