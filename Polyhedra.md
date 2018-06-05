@@ -44,11 +44,9 @@ Should deprecation warnings just be printed for a certain `debugLevel`?
 ## Normaliz interface
 There is a Normaliz package, can we use it to compute Hilbert bases of cones? Especially cones with lineality.
 
-## cellDecompose
-What should the input of this method be? Right now it depends on the order of lattice points of the polytope, but instead of the lattice points it takes the polytope as input.
-#### Changes made
-- Rename `cellDecompose` to `regularSubdivision`
-- `cellDecompose` calls `regularSubdivision`, but gives a deprecation warning
+## secondaryPolytope
+This method is neither tested nor documented well. It needs to be removed or refactored.
+
 
 # Completed Tasks
 
@@ -62,3 +60,12 @@ Add method `regularTriangulation` for a polytope, interfacing TOPCOM. Add deprec
 - added tests for `volume`
 - made a new method called `regularTriangulation` that calls Topcom.m2
 - `triangulate` added for backwards compatibility, but has a warning
+
+## cellDecompose
+What should the input of this method be? Right now it depends on the order of lattice points of the polytope, but instead of the lattice points it takes the polytope as input.
+#### Changes made
+- Rename `cellDecompose` to `regularSubdivision`
+- `cellDecompose` calls `regularSubdivision`, but gives a deprecation warning
+- Add method `regularSubdivision(Matrix, Matrix)`. This can be called directly, but is also used by `regularSubdivision(Polyhedron, Matrix)`.
+- Add tests for all methods.
+- Augment and migrate documentation.
