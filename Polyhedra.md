@@ -36,6 +36,11 @@ Sources:
 ## Eliminate deprecation warnings in documentation.
 Should deprecation warnings just be printed for a certain `debugLevel`?
 
+### Changes made
+- Deprecated methods moved to separate file.
+- Eliminated deprecated usage of methods from documentation and tests.
+- Add documentation for deprecated methods pointing to new method.
+
 ## Normaliz interface
 There is a Normaliz package, can we use it to compute Hilbert bases of cones? Especially cones with lineality.
 
