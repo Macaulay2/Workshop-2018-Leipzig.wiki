@@ -23,6 +23,7 @@ docker run -it -v /path/to/M2/source/:/home/USER/M2 --name m2build m2env /bin/ba
 Once inside you can build M2 according to the [instructions](http://www2.macaulay2.com/Macaulay2/Downloads/SourceCode/index.html).
 
 # Open Tasks
+## Change hypercube to hyperCube
 ## Add tests for PolyhedraComplex
 
 ## Intersection Cohomology
