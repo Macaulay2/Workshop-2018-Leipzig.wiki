@@ -9,7 +9,7 @@ It still has many parts without tests. Some older todos can be found in the file
 
 Furthermore in a second part of this project we want to build an interface to the [polymake](https://polymake.org/doku.php) library. This is not the same as the existing polymake interface that writes and reads files.
 
-## Setup
+# Setup
 In order to work on Polyhedra, you need a recent version of M2 and a clone or fork of [my fork of M2](https://github.com/lkastner/M2).
 
 If you want to participate in attaching polymake, you need an installed version of polymake as well. To circumvent issues with different operating systems, I have prepared a [Dockerfile](https://github.com/lkastner/dockerfiles/blob/master/build_env/M2_pm/Dockerfile) (see [Docker](https://www.docker.com/)). You should download it, add a user with the same uid and gid as yours inside the container, and build it with
@@ -22,34 +22,37 @@ docker run -it -v /path/to/M2/source/:/home/USER/M2 --name m2build m2env /bin/ba
 ```
 Once inside you can build M2 according to the [instructions](http://www2.macaulay2.com/Macaulay2/Downloads/SourceCode/index.html).
 
-## Tasks
-### Add tests for PolyhedraComplex
-### Triangulations
-What should the datatype of a triangulation be? Refactor the method computing a triangulation.
+# Open Tasks
+## Add tests for PolyhedraComplex
 
-Add method `regularTriangulation` for a polytope, interfacing TOPCOM. Add deprecation warning to `triangulate`. Replace internal usages of `triangulate` by `regularTriangulation`.
-
-#### Changes made
-- renamed `triangulate` to `barycentricTriangulation`
-- added tests for `volume`
-- made a new method called `regularTriangulation` that calls Topcom.m2
-- `triangulate` added for backwards compatibility, but has a warning
-
-### Intersection Cohomology
+## Intersection Cohomology
 Can we implement combinatorial intersection cohomology for fans?
 Sources: 
 - Overview: [Braden](https://arxiv.org/abs/math/0511488)
 - Basic constructions: [BBFK1](https://arxiv.org/abs/math/0002181), [BL](https://arxiv.org/abs/math/0002006)
 - Proofs of Hard Lefschetz and Hodge–Riemann relations: [Karu](https://arxiv.org/abs/math/0112087), [BBFK2](https://arxiv.org/abs/math/0309352), [BL2](https://arxiv.org/abs/math/0302236)
 
-### Eliminate deprecation warnings in documentation.
+## Eliminate deprecation warnings in documentation.
 Should deprecation warnings just be printed for a certain `debugLevel`?
 
-### Normaliz interface
+## Normaliz interface
 There is a Normaliz package, can we use it to compute Hilbert bases of cones? Especially cones with lineality.
 
-### cellDecompose
+## cellDecompose
 What should the input of this method be? Right now it depends on the order of lattice points of the polytope, but instead of the lattice points it takes the polytope as input.
 #### Changes made
 - Rename `cellDecompose` to `regularSubdivision`
 - `cellDecompose` calls `regularSubdivision`, but gives a deprecation warning
+
+# Completed Tasks
+
+## Triangulations
+What should the datatype of a triangulation be? Refactor the method computing a triangulation.
+
+Add method `regularTriangulation` for a polytope, interfacing TOPCOM. Add deprecation warning to `triangulate`. Replace internal usages of `triangulate` by `regularTriangulation`.
+
+### Changes made
+- renamed `triangulate` to `barycentricTriangulation`
+- added tests for `volume`
+- made a new method called `regularTriangulation` that calls Topcom.m2
+- `triangulate` added for backwards compatibility, but has a warning
