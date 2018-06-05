@@ -10,3 +10,5 @@ Q1. When I am working on documentation, my workflow is:
   * Do I really have to uninstall/reinstall if I *only* want to remake the documentation?
 
 Q2. Could not "=" just default to ":=" when defining a function?
+
+Q3. Is there a way to get a summary of failed tests when running `check "PACKAGE"`? A list at the end telling me where they are.
