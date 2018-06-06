@@ -23,7 +23,7 @@ docker run -it -v /path/to/M2/source/:/home/USER/M2 --name m2build m2env /bin/ba
 Once inside you can build M2 according to the [instructions](http://www2.macaulay2.com/Macaulay2/Downloads/SourceCode/index.html).
 
 # Open Tasks
-## Change hypercube to hyperCube
+
 ## Add tests for PolyhedraComplex
 
 ## Intersection Cohomology
@@ -69,3 +69,5 @@ What should the input of this method be? Right now it depends on the order of la
 - Add method `regularSubdivision(Matrix, Matrix)`. This can be called directly, but is also used by `regularSubdivision(Polyhedron, Matrix)`.
 - Add tests for all methods.
 - Augment and migrate documentation.
+
+## ~~Change hypercube to hyperCube~~
