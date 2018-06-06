@@ -3,3 +3,4 @@
 3. peek [object], will give you the internal details of an object
 4. code methods [function], will show you the Macaulay2 code behind most functions and where you can find the code
 5. ``viewHelp x" brings up the HTML documentation for function/object/etc x.
+6. peek'_n will peek n levels deep
