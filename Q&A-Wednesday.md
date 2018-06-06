@@ -82,20 +82,15 @@ Q8: Can emacs M2-mode indent M2 code like c++-mode indents C++ code?
 
 Q9: Why are some rings that print the same not equal?
 
-`R = QQ[x,y]
-
+```
+R = QQ[x,y]
 I = sub (ideal (x), QQ[x,y])
-
 f = map(QQ[s,t], QQ[x,y],{s,t})
-
 source f
-
 ring I
-
 source f == ring I
-
 source f === ring I
-
-f I`
+f I
+```
 
 How to best compare ("=") two rings? (Orlando)
