@@ -65,3 +65,5 @@ o18 : Expression of class Product
 ***
 
 Q6. How do you use the debugger? (diego)
+
+Q7: How do we test a method that returns a ring? (Polyhedra Team) 
