@@ -1,1 +1,1 @@
-1. I wish I had known about autocomplete feature in emacs sooner (M=alt): M -/
+1. I wish I had known about autocomplete feature in emacs sooner (M=meta): M -/
