@@ -72,37 +72,8 @@ _[Dan]: There is some documentation [here](https://faculty.math.illinois.edu/Mac
 
 Q7: How do we test a method that returns a ring? (Polyhedra Team) 
 
-_[Dan]: There's no easy way to ensure a computed ring `R` is the "right" ring, because it's a mutable object, but you could do some naive tests, such as checking the number of generators, their degrees, and the monomial ordering.  You can check all of those features simultaneously by verifying that `options R` is equal (`===`) to what you expect.  Use `toExternalString to get a version of the options suitable for entering in a test file.  Here is an example:_
-
-```
-i1 : R=QQ[x]
-
-o1 = R
-
-o1 : PolynomialRing
-
-i2 : toExternalString options R
-
-o2 = new OptionTable from {DegreeLift => null, Variables => {symbol x}, DegreeRank => 1,
-     Global => true, Inverses => false, MonomialOrder => new VerticalList from {MonomialSize
-     => 32,GRevLex => {1},Position => Up}, Degrees => {{1}}, WeylAlgebra => {}, Join =>
-     null, Local => false, Heft => {1}, Constants => false, DegreeMap => null,
-     SkewCommutative => {}}
-
-i3 : R' = QQ[x]
-
-o3 = R'
-
-o3 : PolynomialRing
-
-i4 : assert ( options R' === new OptionTable from {DegreeLift => null, Variables => {symbol x}, DegreeRank => 1,
-	 Global => true, Inverses => false, MonomialOrder => new VerticalList from {MonomialSize
-	 => 32,GRevLex => {1},Position => Up}, Degrees => {{1}}, WeylAlgebra => {}, Join =>
-	 null, Local => false, Heft => {1}, Constants => false, DegreeMap => null,
-	 SkewCommutative => {}})
-                    
-i5 : 
-```
-
+_[Dan]: There's no easy way to make sure it's the "right" ring, but you could do some naive tests, such as checking the number of generators, their degrees, and the monomial ordering._
 
 ***
+
+Q8: Can emacs M2-mode indent M2 code like c++-mode indents C++ code?
