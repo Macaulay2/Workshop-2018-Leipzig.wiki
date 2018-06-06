@@ -27,6 +27,7 @@ _[Dan]: But what if you want it to do what "=" does?  For example, as in this co
        a = bar;
        ...)
 ```
+_[diego] The question is why variables inside a function are not declared as local by default?
 
 ***
 
@@ -62,3 +63,5 @@ o18 : Expression of class Product
 ```
 
 ***
+
+Q6. How do you use the debugger? (diego)
