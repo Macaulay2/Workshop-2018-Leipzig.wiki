@@ -18,16 +18,15 @@ _By the way, bug reports, if you're convinced you have encountered a bug, can fr
 
 Q2. Could not "=" just default to ":=" when defining a function? (thomas)
 
-_[Dan]: But what if you want it to do what "=" does?  For example, as in this code:_
+_[Dan]: Maybe this should give an error:_
 
 ```
    f = () -> (
-       a := foo;
        ...
        a = bar;
        ...)
 ```
-_[diego] The question is why variables inside a function are not declared as local by default?
+_[diego] Save us more work!  We don't want to type all those colons!_
 
 ***
 
