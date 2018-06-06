@@ -18,7 +18,7 @@ _By the way, bug reports, if you're convinced you have encountered a bug, can fr
 
 Q2. Could not "=" just default to ":=" when defining a function? (thomas)
 
-_[Dan]: Maybe this should give an error:_
+_[Dan]: This gives an error, so you get informed soon enough:_
 
 ```
    f = () -> (
