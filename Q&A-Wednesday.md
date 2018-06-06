@@ -9,7 +9,7 @@ Q1. When I am working on documentation, my workflow is:
   * If I don't do `restart`, the documentation doesn't get remade.  Is it really necessary?
   * Do I really have to uninstall/reinstall if I *only* want to remake the documentation?
 
-_[Dan]: Thanks for mentioning this, this is a bug, so I fixed it in [this commit](https://github.com/Macaulay2/M2/commit/1a2d2f6894f39b8aa0a7d20ed85fe4eb7c7b15fe).  So after the next release (1.11.1), you can just run installPackage repeatedly._
+_[Dan]: Thanks for mentioning this, this is a bug, so I fixed it in [this commit](https://github.com/Macaulay2/M2/commit/1a2d2f6894f39b8aa0a7d20ed85fe4eb7c7b15fe).  So after the next release (1.11.1), you can just run `installPackage "Foo"` or even `loadPackage ("Foo", Reload=>true)` repeatedly._
 
 _By the way, bug reports, if you're convinced you have encountered a bug, can fruitfully be reported at [M2 issues](https://github.com/Macaulay2/M2/issues) by making a new issue, after searching to see whether it already has been reported._
 
