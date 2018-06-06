@@ -1,8 +1,10 @@
 Welcome to the Workshop-2018-Leipzig wiki!
 
-[Q&A Questions for Monday](https://github.com/Macaulay2/Workshop-2018-Leipzig/wiki/Q&A-Monday-Afternoon)
+[Q&A Thursday](https://github.com/Macaulay2/Workshop-2018-Leipzig/wiki/Q&A-Thursday)
 
 [Q&A Wednesday](https://github.com/Macaulay2/Workshop-2018-Leipzig/wiki/Q&A-Wednesday)
+
+[Q&A Questions for Monday](https://github.com/Macaulay2/Workshop-2018-Leipzig/wiki/Q&A-Monday-Afternoon)
 
 [70 Things I wish I knew](https://github.com/Macaulay2/Workshop-2018-Leipzig/wiki/70-Things-I-wish-I-knew-when-I-started-using-Macaulay2)
 
