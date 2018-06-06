@@ -18,7 +18,23 @@ _By the way, bug reports, if you're convinced you have encountered a bug, can fr
 
 Q2. Could not "=" just default to ":=" when defining a function?
 
+_[Dan]: But what if you want it to do what "=" does?  For example, as in this code:_
+
+```
+   f = () -> (
+       a := foo;
+       ...
+       a = bar;
+       ...)
+```
+
+***
+
 Q3. Is there a way to get a summary of failed tests when running `check "PACKAGE"`? A list at the end telling me where they are. Alternatively, can I make `check` stop at the first error?
+
+_[Dan]: There is currently no optional argument to `check` to make it do that, but what I usually do is just search for the string ` *** ` (including the spaces).  We've uniformly implemented our error messages to print that string, since it's commonly used._
+
+***
 
 Q4. What does `make check` do?
 
