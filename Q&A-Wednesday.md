@@ -72,7 +72,7 @@ _[Dan]: There is some documentation [here](https://faculty.math.illinois.edu/Mac
 
 Q7: How do we test a method that returns a ring? (Polyhedra Team) 
 
-_[Dan]: There's no easy way to make a computed ring `R` is the "right" ring, but you could do some naive tests, such as checking the number of generators, their degrees, and the monomial ordering.  You can check all of those features simultaneously by verifying that `options R` is equal (`===`) to what you expect.  Use `toExternalString to get a version of the options suitable for entering in a test file.  Here is an example:_
+_[Dan]: There's no easy way to ensure a computed ring `R` is the "right" ring, because it's a mutable object, but you could do some naive tests, such as checking the number of generators, their degrees, and the monomial ordering.  You can check all of those features simultaneously by verifying that `options R` is equal (`===`) to what you expect.  Use `toExternalString to get a version of the options suitable for entering in a test file.  Here is an example:_
 
 ```
 i1 : R=QQ[x]
