@@ -66,4 +66,12 @@ o18 : Expression of class Product
 
 Q6. How do you use the debugger? (diego)
 
+_[Dan]: There is some documentation [here](https://faculty.math.illinois.edu/Macaulay2/doc/Macaulay2-1.11/share/doc/Macaulay2/Macaulay2Doc/html/_the_spdebugger.html)._
+
+***
+
 Q7: How do we test a method that returns a ring? (Polyhedra Team) 
+
+_[Dan]: There's no easy way to make sure it's the "right" ring, but you could do some naive tests, such as checking the number of generators, their degrees, and the monomial ordering._
+
+***
