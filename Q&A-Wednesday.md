@@ -16,7 +16,7 @@ _By the way, bug reports, if you're convinced you have encountered a bug, can fr
 ***
 
 
-Q2. Could not "=" just default to ":=" when defining a function?
+Q2. Could not "=" just default to ":=" when defining a function? (thomas)
 
 _[Dan]: But what if you want it to do what "=" does?  For example, as in this code:_
 
