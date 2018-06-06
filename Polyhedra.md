@@ -71,3 +71,8 @@ What should the input of this method be? Right now it depends on the order of la
 - Augment and migrate documentation.
 
 ## ~~Change hypercube to hyperCube~~
+
+## Add additional constructor for `hypercube`
+Now one can also give a lower and upper bound for the hypercube.
+## Add simplex constructor
+The command `simplex d` constructs a `d`-dimensional simplex in `d`-dimensional space, the convex hull of the origin and the unit vectors. The old constructor `stdSimplex` stays in, but it constructed the simplex in `(d+1)`-dimensional space as the convex hull of the unit vectors.
