@@ -47,6 +47,7 @@ There is a Normaliz package, can we use it to compute Hilbert bases of cones? Es
 ## secondaryPolytope
 This method is neither tested nor documented well. It needs to be removed or refactored.
 
+## Add thanks to new contributors
 
 # Completed Tasks
 
