@@ -7,3 +7,4 @@
 7. `make check` checks everything and should be run before any pull request.
 8. `toExternalString P` gives me a string constructing `P`
 9. That you can use " list / function " to apply a function to all the elements in a list. 
+10. Use `last baseName` to get the index of a subscripted variable, e.g. `last baseName x_{2,3}` is `{2, 3}`.
