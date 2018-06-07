@@ -81,11 +81,13 @@ _[Dan]: There is some documentation [here](https://faculty.math.illinois.edu/Mac
 
 Q7: How do we test a method that returns a ring? (Polyhedra Team) 
 
-_[Dan]: There's no easy way to make sure it's the "right" ring, but you could do some naive tests, such as checking the number of generators, their degrees, and the monomial ordering._
+_[Dan]: There's no easy way to make sure it's the "right" ring, but you could do some naive tests, such as checking the number of generators, their degrees, and the monomial ordering.  See line `i36` below for a way to do this systematically._
 
 ***
 
 Q8: Can emacs M2-mode indent M2 code like c++-mode indents C++ code?
+
+_[Dan]: During discussion we found that the main complaint is that TAB indents only when the point is to the left of all the text in the line, otherwise it inserts itself.  The code should be easy to change._
 
 ***
 
@@ -102,7 +104,11 @@ source f === ring I
 f I
 ```
 
-How to best compare ("=") two rings? (Orlando)
+How to best compare ("==") two rings? (Orlando)
+
+_[Dan]: Currently `R==R'` is undefined.  If the two rings are both quotient rings of polynomial rings
+over coefficient rings that are equal to each other, then you could check that the lists of names of generators are the same and the ideals are equal to each other._
+
 
 ***
 
