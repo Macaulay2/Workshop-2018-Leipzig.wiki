@@ -1,1 +1,1 @@
-Questions go here.
+Q1: What is the state of Macaulay2 interfacing with other mathematical software (e.g. Sage)? Are there plans for extending it? (Markus)
