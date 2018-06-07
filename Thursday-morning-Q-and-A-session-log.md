@@ -691,11 +691,11 @@ o83 = a       b
 
 i84 : "a\0b"
 
-o84 = a b
+o84 = ab
 
-i85 : "a b"
+i85 : "ab"
 
-o85 = a b
+o85 = ab
 
 i86 : 你好 = res coker vars R
 
