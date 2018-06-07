@@ -6,3 +6,4 @@
 6. peek'_n will peek n levels deep
 7. `make check` checks everything and should be run before any pull request.
 8. `toExternalString P` gives me a string constructing `P`
+9. That you can use " list / function " to apply a function to all the elements in a list. 
