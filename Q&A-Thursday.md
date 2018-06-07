@@ -21,3 +21,5 @@ Q3: If I let M2 run a shell command, it seems to ignore settings in my .profile.
 Q4: The Vector class doesn't include an innerProduct method, so I defined Vector * Vector to do. This function doesn't warrant a package, so what is the best way for me to share my function with the world?
 
 Q5: Is there a comprehensive guide for documentation, for either the old documentation style, or SimpleDoc? E.g. creating (external) hyperlinks, numbered lists, etc. (Justin)
+
+Q6: - I have a method that multiplies a ToricDivisor and a cone, with method signature ```ToricDivisor * List := (D, C) ->```. I have written documentation for this method. Typing ```help (symbol *, ToricDivisor, List)``` into the shell shows the correct documentation for this method. However, on the documentation page ```viewHelp "Chow" ```, this particular method is not on the documentation page. Why does this happen? (Sameera)
