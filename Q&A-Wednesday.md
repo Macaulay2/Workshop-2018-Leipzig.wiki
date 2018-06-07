@@ -23,10 +23,18 @@ _[Dan]: This gives an error, so you get informed soon enough:_
 ```
    f = () -> (
        ...
-       a = bar;
+       x = 555;
        ...)
 ```
 _[diego] Save us more work!  We don't want to type all those colons!_
+
+_[Dan]: One suggestion during discussion was that `x` above should be local by default if there is
+no global symbol of the same name already defined.  But that will lead to programming errors, because
+it will be difficult to determine, by looking at the code above, whether such an x has been defined --
+it might even be defined in other files that are loaded above, or in the file that loads the current
+file.  Also, the code above could change later on._
+
+_I don't see how to achieve this desire -- both functionalities are needed.
 
 ***
 
@@ -60,6 +68,8 @@ o18 = (x)(x + 1)(x + 2)
 
 o18 : Expression of class Product
 ```
+
+_[Dan]: See line `o28` below for an answer to a more precise version of the original question._
 
 ***
 
