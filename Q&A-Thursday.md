@@ -18,4 +18,4 @@ Both are fine if stored in a file and then loaded.
 
 Q3: If I let M2 run a shell command, it seems to ignore settings in my .profile. Is it possible to change this behaviour?
 
-Q4: The Vector class doesn't include an innerProduct method.  I can define Vector * Vector, but what is the best way for me to share my function with the world?
+Q4: The Vector class doesn't include an innerProduct method, so I defined Vector * Vector to do. This function doesn't warrant a package, so what is the best way for me to share my function with the world?
