@@ -33,13 +33,6 @@ Sources:
 - Basic constructions: [BBFK1](https://arxiv.org/abs/math/0002181), [BL](https://arxiv.org/abs/math/0002006)
 - Proofs of Hard Lefschetz and Hodge–Riemann relations: [Karu](https://arxiv.org/abs/math/0112087), [BBFK2](https://arxiv.org/abs/math/0309352), [BL2](https://arxiv.org/abs/math/0302236)
 
-## Eliminate deprecation warnings in documentation.
-Should deprecation warnings just be printed for a certain `debugLevel`?
-
-### Changes made
-- Deprecated methods moved to separate file.
-- Eliminated deprecated usage of methods from documentation and tests.
-- Add documentation for deprecated methods pointing to new method.
 
 ## Normaliz interface
 There is a Normaliz package, can we use it to compute Hilbert bases of cones? Especially cones with lineality.
@@ -80,3 +73,14 @@ What should the input of this method be? Right now it depends on the order of la
 Now one can also give a lower and upper bound for the hypercube.
 ## Add simplex constructor
 The command `simplex d` constructs a `d`-dimensional simplex in `d`-dimensional space, the convex hull of the origin and the unit vectors. The old constructor `stdSimplex` stays in, but it constructed the simplex in `(d+1)`-dimensional space as the convex hull of the unit vectors.
+
+
+## Eliminate deprecation warnings in documentation.
+Should deprecation warnings just be printed for a certain `debugLevel`?
+
+No: Otherwise nobody adapts to the new usage.
+
+### Changes made
+- Deprecated methods moved to separate file.
+- Eliminated deprecated usage of methods from documentation and tests.
+- Add documentation for deprecated methods pointing to new method.
