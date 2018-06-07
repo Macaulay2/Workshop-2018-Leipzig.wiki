@@ -15,3 +15,5 @@ f = () -> (
    )
 ```
 Both are fine if stored in a file and then loaded.
+
+Q3: If I let M2 run a shell command, it seems to ignore settings in my .profile. Is it possible to change this behaviour?
