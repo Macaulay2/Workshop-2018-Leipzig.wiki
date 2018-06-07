@@ -7,4 +7,11 @@ f = () -> (
 
    )
 ```
-This code is a perfectly fine definition of a function if stored in a file and then loaded.
+Now run this code with F11:
+```
+f = () -> (
+   print "Hi!"
+ 
+   )
+```
+Both are fine if stored in a file and then loaded.
