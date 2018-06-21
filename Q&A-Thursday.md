@@ -16,6 +16,10 @@ f = () -> (
 ```
 Both are fine if stored in a file and then loaded.
 
+The audience seems to prefer to allow blank lines.  In emacs, a Control-C interrupt character will
+successfully interrupt the entry of an unfinished multiline expression, but not in a terminal window.
+I've made that into an issue here: https://github.com/Macaulay2/M2/issues/813 .
+
 Q3: If I let M2 run a shell command, it seems to ignore settings in my .profile. Is it possible to change this behaviour?
 
 Q4: The Vector class doesn't include an innerProduct method, so I defined Vector * Vector to do. This function doesn't warrant a package, so what is the best way for me to share my function with the world?
